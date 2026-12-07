@@ -1,0 +1,157 @@
+{
+  "vm": [
+    {
+      "name": "web-server",
+      "os": "Ubuntu 24.04",
+      "cpu": "2",
+      "ram": "4",
+      "disk": "30",
+      "ssh": "restricted",
+      "web": true,
+      "id": "mxdpkoqy0e5jh1",
+      "status": "En ejecución"
+    }
+  ],
+  "apps": [
+    {
+      "name": "pruebas",
+      "runtime": "Node.js",
+      "version": "1.0.0",
+      "https": true,
+      "id": "mxdtbu0y4j09gu",
+      "status": "Disponible"
+    }
+  ],
+  "users": [
+    {
+      "name": "MARIANA GONZALEZ",
+      "email": "marianaglez@almancenessol.com",
+      "license": "Business Basic",
+      "id": "mxdpzyqkyslgx0",
+      "mfa": true
+    }
+  ],
+  "answers": {
+    "0": "Cliente",
+    "1": "Proveedor",
+    "2": "Cliente",
+    "3": "Proveedor",
+    "4": "Cliente",
+    "5": "Proveedor"
+  },
+  "tickets": {
+    "0": true,
+    "1": true,
+    "2": true
+  },
+  "logs": [
+    {
+      "time": "7/12/2026, 4:00:56 p.m.",
+      "msg": "Ticket resuelto: Cuenta sin protección"
+    },
+    {
+      "time": "7/12/2026, 3:59:18 p.m.",
+      "msg": "Ticket resuelto: Aplicación sin desplegar"
+    },
+    {
+      "time": "7/12/2026, 3:59:08 p.m.",
+      "msg": "Despliegue simulado: pruebas"
+    },
+    {
+      "time": "7/12/2026, 3:57:47 p.m.",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 3:57:30 p.m.",
+      "msg": "Ticket resuelto: Servidor expuesto a Internet"
+    },
+    {
+      "time": "7/12/2026, 3:57:22 p.m.",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 3:57:19 p.m.",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 3:57:18 p.m.",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 3:57:17 p.m.",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 3:57:16 p.m.",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 3:57:13 p.m.",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 3:56:27 p.m.",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 3:55:42 p.m.",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 3:55:42 p.m.",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 3:55:31 p.m.",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 3:55:21 p.m.",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 2:26:57 p.m.",
+      "msg": "Ticket resuelto: Cuenta sin protección"
+    },
+    {
+      "time": "7/12/2026, 2:26:29 p.m.",
+      "msg": "user-license · MARIANA GONZALEZ"
+    },
+    {
+      "time": "7/12/2026, 2:26:25 p.m.",
+      "msg": "user-mfa · MARIANA GONZALEZ"
+    },
+    {
+      "time": "7/12/2026, 2:26:20 p.m.",
+      "msg": "user-license · MARIANA GONZALEZ"
+    },
+    {
+      "time": "7/12/2026, 2:25:55 p.m.",
+      "msg": "Usuario creado: MARIANA GONZALEZ"
+    },
+    {
+      "time": "7/12/2026, 2:16:22 p.m.",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 2:16:16 p.m.",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 2:15:38 p.m.",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 2:14:56 p.m.",
+      "msg": "vm-ssh · web-server"
+    },
+    {
+      "time": "7/12/2026, 2:14:49 p.m.",
+      "msg": "vm-toggle · web-server"
+    },
+    {
+      "time": "7/12/2026, 2:14:03 p.m.",
+      "msg": "Instancia creada: web-server"
+    }
+  ]
+}
